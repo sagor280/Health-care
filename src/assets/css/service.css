@@ -1,12 +1,9 @@
-
 /* Services Section Overall Styling */
 .services-section {
     position: relative;
     padding: 100px 20px;
     background: #f9fbfe;
-    /* Light background for the section */
     overflow: hidden;
-    /* Important for containing floating circles */
 }
 
 /* Container for main content, centered */
@@ -15,20 +12,6 @@
     margin: 0 auto;
     position: relative;
     z-index: 2;
-    /* Ensures content is above floating circles */
-}
-
-/* Floating background circles for aesthetic appeal */
-.floating-circle {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(30px);
-    /* Soft blur effect */
-    width: 200px;
-    height: 200px;
-    z-index: 1;
-    /* Behind the main content */
-    /* Background color set dynamically in JS for variety */
 }
 
 /* Section Header Styling */
@@ -40,14 +23,12 @@
 .section-title {
     font-size: 2.5rem;
     color: #2a4365;
-    /* Darker blue for titles */
     margin-bottom: 15px;
     font-weight: 700;
 }
 
 .section-subtitle {
     color: #4a5568;
-    /* Slightly lighter text for subtitles */
     font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto 20px;
@@ -57,7 +38,6 @@
     width: 80px;
     height: 4px;
     background: #3a86ff;
-    /* Accent color for underline */
     margin: 0 auto;
     border-radius: 2px;
 }
@@ -66,9 +46,7 @@
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    /* Responsive grid */
     gap: 30px;
-    /* Space between cards */
 }
 
 /* Individual Service Card Styling */
@@ -77,12 +55,9 @@
     border-radius: 20px;
     padding: 40px 30px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    /* Soft shadow */
     transition: all 0.3s ease;
-    /* Smooth transitions for hover effects */
     position: relative;
     overflow: hidden;
-    /* Ensures decoration doesn't spill */
     z-index: 1;
 }
 
@@ -93,9 +68,7 @@
     left: 0;
     width: 100%;
     height: 5px;
-    /* Top border for each card, colored by service */
     background: var(--service-color);
-    /* Custom CSS property for dynamic color */
 }
 
 /* Service Icon Container and Background */
@@ -104,7 +77,6 @@
     width: 80px;
     height: 80px;
     margin: 0 auto 25px;
-    /* Centered icon */
 }
 
 .service-icon-bg {
@@ -113,9 +85,7 @@
     height: 100%;
     border-radius: 50%;
     background: rgba(58, 134, 255, 0.1);
-    /* Light background for icon */
     z-index: -1;
-    /* Behind the actual icon */
 }
 
 .service-icon {
@@ -126,11 +96,9 @@
     justify-content: center;
     font-size: 2.5rem;
     color: var(--service-color);
-    /* Icon color matches service accent */
     background: white;
     border-radius: 50%;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-    /* Shadow for icon */
 }
 
 .service-icon-svg {
@@ -161,7 +129,6 @@
     margin: 0 auto;
     padding: 12px 20px;
     border-radius: 50px;
-    /* Pill-shaped button */
     background: white;
     color: var(--service-color);
     border: 1px solid var(--service-color);
@@ -172,7 +139,6 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-    /* Space between text and arrow */
 }
 
 .button-arrow {
@@ -188,7 +154,6 @@
     height: 150px;
     border-radius: 50%;
     border: 2px dashed rgba(58, 134, 255, 0.2);
-    /* Dashed border for decoration */
     z-index: -1;
 }
 
@@ -200,13 +165,11 @@
     right: 0;
     bottom: 0;
     background: rgba(0, 0, 0, 0.7);
-    /* Dark semi-transparent background */
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 1000;
     backdrop-filter: blur(5px);
-    /* Blur effect for the background */
 }
 
 .service-modal {
@@ -215,13 +178,10 @@
     max-width: 600px;
     width: 90%;
     max-height: 90vh;
-    /* Limits height for long content */
     overflow-y: auto;
-    /* Allows scrolling if content is too long */
     padding: 30px;
     position: relative;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
-    /* Prominent shadow */
 }
 
 .close-modal {
@@ -239,7 +199,6 @@
 .close-modal:hover {
     color: #2a4365;
     transform: rotate(90deg);
-    /* Little spin on close button hover */
 }
 
 .modal-header {
@@ -252,7 +211,6 @@
 .modal-icon {
     font-size: 2.5rem;
     min-width: 60px;
-    /* Ensures icon container has a fixed width */
     height: 60px;
     display: flex;
     align-items: center;
@@ -273,7 +231,6 @@
 
 .modal-features {
     background: #f8fafc;
-    /* Light background for features list */
     border-radius: 10px;
     padding: 20px;
     margin: 25px 0;
@@ -289,7 +246,6 @@
     padding-left: 20px;
     margin: 0;
     list-style: disc;
-    /* Default disc for list items */
 }
 
 .modal-features li {
@@ -307,9 +263,7 @@
     font-weight: 600;
     font-size: 1rem;
     text-align: center;
-    /* Ensure text is centered */
     text-decoration: none;
-    /* Remove underline from Link */
     cursor: pointer;
     transition: all 0.3s ease;
     margin-top: 20px;
@@ -332,7 +286,6 @@
 
     .services-grid {
         grid-template-columns: 1fr;
-        /* Stack cards on smaller screens */
         gap: 20px;
     }
 

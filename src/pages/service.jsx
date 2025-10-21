@@ -47,40 +47,11 @@ const Services = () => {
 
   const closeModal = () => {
     setIsModalOpen(false);
-    setSelectedService(null); // Clear selected service when modal closes
+    setSelectedService(null);
   };
 
   return (
     <section className="services-section">
-      {/* Floating background circles */}
-      {[...Array(8)].map((_, i) => (
-        <motion.div
-          key={`circle-${i}`}
-          className="floating-circle"
-          initial={{
-            opacity: 0,
-            scale: 0.5
-          }}
-          animate={{
-            opacity: [0.1, 0.3, 0.1],
-            scale: [0.8, 1.2, 0.8],
-            x: Math.sin(i) * 50,
-            y: Math.cos(i) * 50
-          }}
-          transition={{
-            duration: 10 + i * 2,
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: i * 0.5
-          }}
-          style={{
-            left: `${10 + (i * 10)}%`,
-            top: `${10 + (i * 5)}%`,
-            background: `rgba(${Math.random() * 100}, ${Math.random() * 100}, 255, 0.1)`
-          }}
-        />
-      ))}
-
       <div className="services-container">
         <motion.div
           className="services-header"
@@ -101,34 +72,12 @@ const Services = () => {
               className="service-card"
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: 0.6,
-                delay: index * 0.1,
-                type: "spring",
-                stiffness: 100
-              }}
+              transition={{ duration: 0.6, delay: index * 0.1, type: "spring", stiffness: 100 }}
               viewport={{ once: true, margin: "-50px" }}
-              whileHover={{
-                y: -15,
-                boxShadow: `0 20px 40px rgba(0, 0, 0, 0.1)`
-              }}
-              style={{
-                '--service-color': service.color
-              }}
+              whileHover={{ y: -15, boxShadow: `0 20px 40px rgba(0, 0, 0, 0.1)` }}
+              style={{ '--service-color': service.color }}
             >
               <div className="service-icon-container">
-                <motion.div
-                  className="service-icon-bg"
-                  animate={{
-                    rotate: [0, 10, -10, 0],
-                    scale: [1, 1.1, 1]
-                  }}
-                  transition={{
-                    duration: 5,
-                    repeat: Infinity,
-                    ease: "easeInOut"
-                  }}
-                />
                 <div className="service-icon">
                   {service.icon}
                 </div>
@@ -158,19 +107,6 @@ const Services = () => {
                   →
                 </motion.span>
               </motion.button>
-
-              <motion.div
-                className="service-card-decoration"
-                animate={{
-                  rotate: [0, 360],
-                  opacity: [0.3, 0.7, 0.3]
-                }}
-                transition={{
-                  duration: 15 + index * 3,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
             </motion.div>
           ))}
         </div>

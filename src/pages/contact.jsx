@@ -64,7 +64,7 @@ const ContactUs = () => {
                 <FaMapMarkerAlt />
               </div>
               <h3>Our Location</h3>
-              <p>123 Medical Center Drive<br />Dhaka 1212, Bangladesh</p>
+              <p>123 Medical Center Drive<br />Chapai 1212, Bangladesh</p>
             </div>
 
             <div className="info-card">
@@ -73,14 +73,14 @@ const ContactUs = () => {
               </div>
               <h3>Phone Number</h3>
               <div className="contact-item">
-                <span>+880 1313-186576</span>
+                <span>+8801319105280</span>
                 <FaCopy 
                   className="copy-icon" 
-                  onClick={() => copyToClipboard('+8801313186576')} 
+                  onClick={() => copyToClipboard('+8801319105280')} 
                 />
               </div>
               <div className="contact-item">
-                <span>+880 1313-186576 (Emergency)</span>
+                <span>+880 1319105280 (Emergency)</span>
                 <FaCopy 
                   className="copy-icon" 
                   onClick={() => copyToClipboard('+8801313186576')} 
@@ -94,17 +94,17 @@ const ContactUs = () => {
               </div>
               <h3>Email Address</h3>
               <div className="contact-item">
-                <span>nazmuss024@gmail.com</span>
+                <span>bdsagorkumar8@gmail.com</span>
                 <FaCopy 
                   className="copy-icon" 
-                  onClick={() => copyToClipboard('nazmuss024@gmail.com')} 
+                  onClick={() => copyToClipboard('bdsagorkumar8@gmail.com')} 
                 />
               </div>
               <div className="contact-item">
-                <span>sakib_41240102036@nub.ac.bd</span>
+                <span>sagor_41240102036@nub.ac.bd</span>
                 <FaCopy 
                   className="copy-icon" 
-                  onClick={() => copyToClipboard('sakib_41240102036@nub.ac.bd')} 
+                  onClick={() => copyToClipboard('sagor_41240102036@nub.ac.bd')} 
                 />
               </div>
             </div>
@@ -121,15 +121,17 @@ const ContactUs = () => {
           </div>
 
           <div className="map-container">
-            <iframe
-              title="Clinic Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.9887086701065!2d90.4247745!3d23.854534699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c676fa285eaf%3A0x670bb89f05e88765!2sTaltola%2C%20Dhaka%201230!5e0!3m2!1sen!2sbd!4v1750238094346!5m2!1sen!2sbd"
-              width="100%"
-              height="100%"
-              style={{ border: 0, borderRadius: '8px' }}
-              allowFullScreen=""
-              loading="lazy"
-            ></iframe>
+           <iframe
+  title="Chapainawabganj Map"
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3627.563984765134!2d88.25131307601275!3d24.604239378097436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fbb6adce9b8e7f%3A0x9e48aed7c8c2e606!2sChapainawabganj%20Polytechnic%20Institute!5e0!3m2!1sen!2sbd!4v1760991537301!5m2!1sen!2sbd"
+  width="100%"           // responsive বানাতে width 100%
+  height="450"
+  style={{ border: 0, borderRadius: "8px" }} // React style object
+  allowFullScreen
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+></iframe>
+
           </div>
         </div>
 
